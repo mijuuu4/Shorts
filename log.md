@@ -13,3 +13,6 @@ Schon benutzt (nicht wiederholen): Monster unter dem Bett, Aufzugknopf null (nur
 Serienzählung: Village Rules #1 = Stimme im Nebel; #3 = dreizehnte Glocke; #4 = Bruder klopft; nächste Folge ist #5.
 Village Rules #3: Beim 13. Glockenschlag Augen zu, wer den Glockengänger sieht, wird von allen vergessen – Nora schaut hin, es ist ihre vergessene Mutter (halbe Halskette).
 Village Rules #4: Klopft dein Bruder nach Einbruch der Dunkelheit, öffne nie – der echte Finn steht draußen und nennt Mira "Bug", der Junge am Feuer hat keinen Schatten.
+| 2026-12-29 | He's Waving at Her Window. Don't Wave Back (Village Rules #5) | https://www.youtube.com/watch?v=DNRdn0qjMGI | gepostet (keine Post-ID, in der App prüfen) |
+
+Village Rules #5: Winkt er am Fenster, winke nie zurück – dunkle Gestalt mit blauem Handschuh (Papa, der letzten Winter zurückwinkte); Lumi versteckt ihre Hände, aber Mama winkt schon. Nächste Folge ist #6.
