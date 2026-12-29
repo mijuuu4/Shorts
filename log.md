@@ -8,11 +8,10 @@
 | 2026-12-26 | Never Let It Walk in Your Footprints (Village Rules #2) | https://www.youtube.com/watch?v=20fR291bkYE | gepostet (keine Post-ID, in der App prüfen) |
 | 2026-12-27 | Never Open Your Eyes at the 13th Bell (Village Rules #3) | https://www.youtube.com/watch?v=t2_Hg6sD6lM | gepostet (keine Post-ID, in der App prüfen) |
 | 2026-12-28 | Never Open the Door After Dark (Village Rules #4) | https://www.youtube.com/watch?v=0js9_62uDRg | gepostet (keine Post-ID, in der App prüfen) |
+| 2026-12-29 | He's Waving at Her Window. Don't Wave Back (Village Rules #5) | https://www.youtube.com/watch?v=DNRdn0qjMGI | gepostet (keine Post-ID, in der App prüfen) |
 
 Schon benutzt (nicht wiederholen): Monster unter dem Bett, Aufzugknopf null (nur Vorschau), Schneemann rückt jede Nacht näher, Opas leerer Teller an Heiligabend, Stimme des ertrunkenen Vaters ruft aus dem Nebel (Hafendorf, stumme Gestalt mit gelbem Schal). Village Rules #2: Fußspuren – dunkle Gestalt tritt in Milos Spuren und nimmt seinen Platz ein (Dorf Pinewick).
 Serienzählung: Village Rules #1 = Stimme im Nebel; #3 = dreizehnte Glocke; #4 = Bruder klopft; nächste Folge ist #5.
 Village Rules #3: Beim 13. Glockenschlag Augen zu, wer den Glockengänger sieht, wird von allen vergessen – Nora schaut hin, es ist ihre vergessene Mutter (halbe Halskette).
 Village Rules #4: Klopft dein Bruder nach Einbruch der Dunkelheit, öffne nie – der echte Finn steht draußen und nennt Mira "Bug", der Junge am Feuer hat keinen Schatten.
-| 2026-12-29 | He's Waving at Her Window. Don't Wave Back (Village Rules #5) | https://www.youtube.com/watch?v=DNRdn0qjMGI | gepostet (keine Post-ID, in der App prüfen) |
-
 Village Rules #5: Winkt er am Fenster, winke nie zurück – dunkle Gestalt mit blauem Handschuh (Papa, der letzten Winter zurückwinkte); Lumi versteckt ihre Hände, aber Mama winkt schon. Nächste Folge ist #6.
