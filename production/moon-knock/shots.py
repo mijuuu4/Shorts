@@ -11,6 +11,10 @@ def tip(p):
     i=min(len(PATH)-1,max(0,int(p*len(PATH))));return V((PATH[i][1],.055,PATH[i][2]))
 def pen(p,jit=0):  # wrist position so the tool tip lands on the door
     q=tip(p);return q+V((-.03,-.235,.02+jit))
+def pen_pose(p,jit,**k):   # solve the wrist so the scriber tip really touches the door
+    q=tip(p)+V((0,0,jit));w=pen(p)
+    for _ in range(6):
+        A.pose(rh=w,**k);t_=A.j['ha1'].matrix_world@V((0,-.03,-.02))+(A.j['ha1'].matrix_world.to_3x3()@(R('X',.2).to_3x3()@V((0,0,-.2))));w=w+(q-t_)
 def base():
     for r in(A,VG):show(r.root,False)
     for o in HSall:hide(o,False)
@@ -58,7 +62,7 @@ def s5(u,t,g):
     VG.head.face(.85+.15*f,(.25*f,0) if t>.9 else (-.1,.12),.5+.5*f,.35*f);LT['ceil'].data.energy=16;LT['mon'].data.energy=9+1*math.sin(g*23);LT['alarm'].data.energy=10*pulse(g,1.27);aim(LT['rim'],(2.3,1.2,2.7),(1.1,.4,1.3),45,(1,.75,.5))
     setcam(mix((2.72,3.66,1.47),(2.45,3.64,1.50),sm(0,2.5,t)),mix((2.32,2.3,1.40),(2.16,2.0,1.38),sm(.6,2,t)),22,.0,1,g,3.2,mix((2.75,2.6,1.5),(1.1,.5,1.3),sm(1.3,1.8,t)))
 def s6(u,t,g):
-    on(A);p=.02+.16*u;AF.outputs[0].default_value=.12;PN.outputs[0].default_value=p;A.pose((.12,-.78,0),pi,.16,head=(.25,.1,0),rh=pen(p,.004*math.sin(t*50)),fr=1,tool=1,elb=(.9,.3,-.6));q=tip(p)
+    on(A);p=.02+.16*u;AF.outputs[0].default_value=.12;PN.outputs[0].default_value=p;pen_pose(p,.004*math.sin(t*50),pos=(.12,-.70,0),yaw=pi,lean=.16,head=(.25,.1,0),fr=1,tool=1,elb=(.9,.3,-.6));q=tip(p)
     LT['lamp'].data.energy=14;aim(LT['key'],(.9,-.25,1.7),q,10,(1,.75,.5));aim(LT['rim'],(-.9,-.5,.7),q,12,(.4,.6,1));sun((.5,.8,-.3),.6);beacon(g,10)
     particles('stream',t,q,70,sp=.9,size=.0035,m='spark',life=.45,d=(.1,-.9,.2),cone=.7);setcam(mix((.42,-.40,1.33),(.30,-.33,1.27),u),q,35,.18,1.5,g,3,q)
 def s7(u,t,g):
@@ -102,7 +106,7 @@ def s14b(u,t,g):
     LT['ceil'].data.energy=14;sun((.7,.25,-.4),2.2);aim(LT['key'],(2.0,.25,1.9),(2.4,-.7,1.72),9,(.6,.85,1));setcam(mix((2.42,.20,1.74),(2.40,-.02,1.74),sm(0,.9,t)),(2.40,-.75,1.74),30,0,1,g)
 def scratchlight(q,e=70):aim(LT['spot'],A.M['H']@V((.26,-.14,.12)),q,e)
 def s15(u,t,g):
-    on(A,1);p=sm(-.5,3.5,t)*1.02 if 0 else min(1.02,.02+t/3.05);AF.outputs[0].default_value=.03;PN.outputs[0].default_value=p;q=tip(p);A.pose((-.02+.25,-.74,0),pi,.14,head=(.30,.2,0),rh=pen(p,.004*math.sin(t*45)) if p<1 else (-.1,-.35,1.1),lh=(.50,-.12,1.45),fr=1,tool=1,elb=(.9,.2,-.7))
+    on(A,1);p=sm(-.5,3.5,t)*1.02 if 0 else min(1.02,.02+t/3.05);AF.outputs[0].default_value=.03;PN.outputs[0].default_value=p;q=tip(p);pen_pose(min(p,.999),.004*math.sin(t*45),pos=(.23,-.70,0),yaw=pi,lean=.14,head=(.30,.2,0),lh=(.50,-.12,1.45),fr=1,tool=1,elb=(.9,.2,-.7))
     LT['lamp'].data.energy=10;scratchlight((0,.06,1.05),34);aim(LT['rim'],(-.9,-.9,1.0),(0,0,1.1),9,(.4,.65,1));beacon(g,12);sun((.6,.7,-.3),.35)
     if p<1:particles('stream',t,q,70,sp=.9,size=.0035,m='spark',life=.45,d=(.1,-.9,.2),cone=.7)
     f=sm(.3,2.9,t);setcam(mix((-.55,-.75,1.32),(-.32,-1.20,1.16),f),mix(q,(0,.06,1.06),sm(.2,1.6,t)),30,-.10*(1-f),1.5,g)
