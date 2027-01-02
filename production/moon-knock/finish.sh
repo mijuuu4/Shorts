@@ -9,5 +9,5 @@ ffmpeg -hide_banner -v error -stats -y -framerate 24 -i $S/fr/%05d.jpg -i $S/mix
 [a][bl]blend=all_mode=screen:all_opacity=0.55,unsharp=5:5:0.45,eq=contrast=1.05:saturation=1.10,vignette=angle=PI/5.5,
 hue=s=0.25:enable='$C',colorbalance=gm=0.10:gh=0.05:enable='$C',drawgrid=w=0:h=6:t=2:c=black@0.22:enable='$C',
 noise=alls=3:allf=t,noise=alls=14:allf=t:enable='$C',ass=$S/subs.ass,format=yuv420p[v]" -map "[v]" -map 1:a \
--af "loudnorm=I=-14:TP=-1.2:LRA=9:linear=true:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh),aresample=48000" \
+-af "loudnorm=I=-14:TP=-1.2:LRA=9:linear=true:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh),aresample=192000,alimiter=limit=0.80:level=false:attack=2:release=60,aresample=48000" \
 -c:v libx264 -preset medium -crf 19 -maxrate 14M -bufsize 20M -profile:v high -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 192k -movflags +faststart -shortest "$1"
